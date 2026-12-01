@@ -1,15 +1,11 @@
-# 我是离殇
+# 我是离殇 🐟
 
----
+- 🐣 I am a developer who dreams of becoming a salted fish, full of passion for AI coding and efficiency tools.
+- 📝 主页：[codelishang.github.io](https://github.com/coderlishang/codelishang.github.io) · GitHub：[coderlishang](https://github.com/coderlishang) · Gitee：[codelishang](https://gitee.com/codelishang)
+- 🚀 开源项目：[token-work-roi](https://github.com/coderlishang/token-work-roi) - 本地 AI 编程 token 投入产出复盘软件 | [Project-vibe-spec](https://github.com/coderlishang/Project-vibe-spec) - Vibe Coding 项目规范 Skill
+- 🛠 持续折腾中：AI 编程工作流 · 效率工具 · 全栈练手项目
 
-你好，我是离殇。努力成为咸鱼的菜鸡。
-
-- GitHub：[coderlishang](https://github.com/coderlishang)
-- Gitee：[codelishang](https://gitee.com/codelishang)
-- 持续维护中：[token-work-roi](https://github.com/coderlishang/token-work-roi)，本地 AI 编程 token 投入产出复盘软件。
-- 开源项目：[codelishang.github.io](https://github.com/coderlishang/codelishang.github.io) · [pic-bed](https://github.com/coderlishang/pic-bed)
-
-## 常用技术
+### 我的技能(my skills)
 
 ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
@@ -19,3 +15,12 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+
+## 今年汇总(This year's summary)
+
+<!-- 由 .github/workflows/metrics.yml 每日自动生成，统计含私有仓库贡献 -->
+![metrics](github-metrics.svg)
+
+### 交个朋友 👬🏻
+
+![friends](https://media.giphy.com/media/LnQjpWaON8nhr21vW/giphy.gif) ___I love to make friends.__ so if you want to say __hi, I'll be happy to meet you more!__ 😊_

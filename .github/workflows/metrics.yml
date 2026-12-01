@@ -1,0 +1,35 @@
+name: 生成 GitHub 指标卡片
+
+on:
+  schedule:
+    # 每天 UTC 1:00（北京时间 9:00）自动刷新
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          # 需要在仓库 Settings → Secrets and variables → Actions 中配置 METRICS_TOKEN
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: coderlishang
+          filename: github-metrics.svg
+          committer_branch: main
+          config_timezone: Asia/Shanghai
+          config_display: large
+
+          # 基础统计（base_indepth 按账号全周期统计，token 为本人时含私有仓库贡献）
+          base: header, activity, community, repositories, metadata
+          base_indepth: yes
+
+          # 语言统计（repo 权限下含私有仓库）
+          plugin_languages: yes
+          plugin_languages_details: bytes-size, percentage
+          plugin_languages_limit: 8
