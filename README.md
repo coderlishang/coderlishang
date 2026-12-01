@@ -21,6 +21,11 @@
 <!-- 由 .github/workflows/metrics.yml 每日自动生成，统计含私有仓库贡献 -->
 ![metrics](github-metrics.svg)
 
+## 历史汇总(History summary)
+
+<!-- 注册至今全周期累计，含私有仓库贡献 -->
+![metrics history](github-metrics-history.svg)
+
 ### 交个朋友 👬🏻
 
 ![friends](https://media.giphy.com/media/LnQjpWaON8nhr21vW/giphy.gif) ___I love to make friends.__ so if you want to say __hi, I'll be happy to meet you more!__ 😊_
