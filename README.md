@@ -29,6 +29,7 @@
 <!-- 注册至今累计，含私有仓库贡献 -->
 <p align="center">
   <img src="stats-lifetime.svg" width="49%" alt="累计统计（含私有仓库贡献）">
+  <img src="langs.svg" width="49%" alt="语言占比（含私有仓库）">
 </p>
 
 ### 交个朋友 👬🏻
