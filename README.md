@@ -18,13 +18,18 @@
 
 ## 今年汇总(This year's summary)
 
-<!-- 由 .github/workflows/metrics.yml 每日自动生成，统计含私有仓库贡献 -->
-![metrics](github-metrics.svg)
+<!-- 由 .github/workflows/stats.yml 每日自动生成，统计含私有仓库贡献 -->
+<p align="center">
+  <img src="stats-year.svg" width="49%" alt="今年统计（含私有仓库贡献）">
+  <img src="langs.svg" width="49%" alt="语言占比（含私有仓库）">
+</p>
 
 ## 历史汇总(History summary)
 
-<!-- 注册至今全周期累计，含私有仓库贡献 -->
-![metrics history](github-metrics-history.svg)
+<!-- 注册至今累计，含私有仓库贡献 -->
+<p align="center">
+  <img src="stats-lifetime.svg" width="49%" alt="累计统计（含私有仓库贡献）">
+</p>
 
 ### 交个朋友 👬🏻
 

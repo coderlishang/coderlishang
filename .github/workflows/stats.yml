@@ -1,0 +1,30 @@
+name: 生成汇总卡片
+
+on:
+  schedule:
+    # 每天 UTC 1:00（北京时间 9:00）自动刷新
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成卡片
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 scripts/generate_cards.py
+
+      - name: 提交卡片
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats-year.svg stats-lifetime.svg langs.svg
+          git diff --staged --quiet || (git commit -m "[chore] 更新汇总卡片 - [Skip GitHub Action]" && git push)
