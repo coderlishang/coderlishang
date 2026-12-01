@@ -65,7 +65,7 @@ query($login: String!, $from: DateTime!) {
     }
     year: contributionsCollection(from: $from) {
       totalCommitContributions
-      restrictedContributions
+      restrictedContributionsCount
       totalPullRequestReviewContributions
     }
   }
@@ -77,7 +77,7 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
     c: contributionsCollection(from: $from, to: $to) {
       totalCommitContributions
-      restrictedContributions
+      restrictedContributionsCount
       totalPullRequestReviewContributions
     }
   }
@@ -103,7 +103,7 @@ def fetch_all():
         nxt = min(cur + timedelta(days=365), end)
         win = gql(WINDOW_QUERY, {"login": USER, "from": cur.isoformat(), "to": nxt.isoformat()})
         c = win["user"]["c"]
-        lifetime_commits += c["totalCommitContributions"] + (c.get("restrictedContributions") or 0)
+        lifetime_commits += c["totalCommitContributions"] + (c.get("restrictedContributionsCount") or 0)
         lifetime_reviews += c["totalPullRequestReviewContributions"]
         cur = nxt
 
@@ -120,7 +120,7 @@ def fetch_all():
     colors = langs.pop("_colors", {})
 
     return {
-        "year_commits": year["totalCommitContributions"] + (year.get("restrictedContributions") or 0),
+        "year_commits": year["totalCommitContributions"] + (year.get("restrictedContributionsCount") or 0),
         "year_reviews": year["totalPullRequestReviewContributions"],
         "lifetime_commits": lifetime_commits,
         "lifetime_reviews": lifetime_reviews,
