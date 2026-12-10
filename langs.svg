@@ -5,9 +5,9 @@
 <rect width="480" height="194" rx="12" fill="url(#g)"/>
 <clipPath id="bar"><rect x="30" y="36" width="420" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="30.00" y="36" width="255.00" height="12" fill="#3178c6"/>
-<rect x="284.40" y="36" width="90.10" height="12" fill="#b07219"/>
-<rect x="373.90" y="36" width="49.26" height="12" fill="#41b883"/>
+<rect x="30.00" y="36" width="255.02" height="12" fill="#3178c6"/>
+<rect x="284.42" y="36" width="90.09" height="12" fill="#b07219"/>
+<rect x="373.91" y="36" width="49.25" height="12" fill="#41b883"/>
 <rect x="422.56" y="36" width="23.19" height="12" fill="#663399"/>
 <rect x="445.14" y="36" width="3.12" height="12" fill="#00ADD8"/>
 <rect x="447.66" y="36" width="2.12" height="12" fill="#3572A5"/>
@@ -16,7 +16,7 @@
 </g>
 <circle cx="36" cy="77" r="5" fill="#3178c6"/>
 <text x="48" y="82" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">TypeScript</text>
-<text x="220" y="82" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">60.57%</text>
+<text x="220" y="82" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">60.58%</text>
 <circle cx="36" cy="103" r="5" fill="#b07219"/>
 <text x="48" y="108" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">Java</text>
 <text x="220" y="108" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">21.31%</text>
