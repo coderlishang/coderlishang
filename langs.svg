@@ -5,37 +5,37 @@
 <rect width="480" height="194" rx="12" fill="url(#g)"/>
 <clipPath id="bar"><rect x="30" y="36" width="420" height="12" rx="6"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="30.00" y="36" width="295.03" height="12" fill="#3178c6"/>
-<rect x="324.43" y="36" width="69.22" height="12" fill="#f1e05a"/>
-<rect x="393.06" y="36" width="21.81" height="12" fill="#b07219"/>
-<rect x="414.27" y="36" width="19.13" height="12" fill="#663399"/>
-<rect x="432.79" y="36" width="12.13" height="12" fill="#41b883"/>
-<rect x="444.32" y="36" width="4.39" height="12" fill="#89e051"/>
-<rect x="448.12" y="36" width="1.59" height="12" fill="#e34c26"/>
-<rect x="449.11" y="36" width="1.49" height="12" fill="#0298c3"/>
+<rect x="30.00" y="36" width="291.65" height="12" fill="#3178c6"/>
+<rect x="321.05" y="36" width="73.55" height="12" fill="#f1e05a"/>
+<rect x="394.01" y="36" width="21.32" height="12" fill="#b07219"/>
+<rect x="414.73" y="36" width="19.14" height="12" fill="#663399"/>
+<rect x="433.27" y="36" width="11.73" height="12" fill="#41b883"/>
+<rect x="444.40" y="36" width="4.34" height="12" fill="#89e051"/>
+<rect x="448.14" y="36" width="1.60" height="12" fill="#e34c26"/>
+<rect x="449.14" y="36" width="1.46" height="12" fill="#0298c3"/>
 </g>
 <circle cx="36" cy="77" r="5" fill="#3178c6"/>
 <text x="48" y="82" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">TypeScript</text>
-<text x="220" y="82" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">70.10%</text>
+<text x="220" y="82" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">69.30%</text>
 <circle cx="36" cy="103" r="5" fill="#f1e05a"/>
 <text x="48" y="108" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">JavaScript</text>
-<text x="220" y="108" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">16.34%</text>
+<text x="220" y="108" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">17.37%</text>
 <circle cx="36" cy="129" r="5" fill="#b07219"/>
 <text x="48" y="134" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">Java</text>
-<text x="220" y="134" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">5.05%</text>
+<text x="220" y="134" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">4.93%</text>
 <circle cx="36" cy="155" r="5" fill="#663399"/>
 <text x="48" y="160" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">CSS</text>
-<text x="220" y="160" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">4.41%</text>
+<text x="220" y="160" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">4.42%</text>
 <circle cx="251" cy="77" r="5" fill="#41b883"/>
 <text x="263" y="82" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">Vue</text>
-<text x="435" y="82" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">2.75%</text>
+<text x="435" y="82" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">2.65%</text>
 <circle cx="251" cy="103" r="5" fill="#89e051"/>
 <text x="263" y="108" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">Shell</text>
-<text x="435" y="108" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">0.90%</text>
+<text x="435" y="108" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">0.89%</text>
 <circle cx="251" cy="129" r="5" fill="#e34c26"/>
 <text x="263" y="134" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">HTML</text>
 <text x="435" y="134" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">0.24%</text>
 <circle cx="251" cy="155" r="5" fill="#0298c3"/>
 <text x="263" y="160" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">Perl</text>
-<text x="435" y="160" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">0.21%</text>
+<text x="435" y="160" text-anchor="end" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="14" fill="#334155">0.20%</text>
 </svg>
